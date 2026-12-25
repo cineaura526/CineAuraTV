@@ -12,6 +12,7 @@ composeCompiler {
 }
 
 android {
+    signingConfigs { create("release") { storeFile = file(System.getenv("KEYSTORE_FILE") ?: "none"); storePassword = System.getenv("KEY_PASSWORD"); keyAlias = "release"; keyPassword = System.getenv("KEY_PASSWORD") } }
     namespace = "com.cineaura"
     compileSdk = 36
 
@@ -29,7 +30,7 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
