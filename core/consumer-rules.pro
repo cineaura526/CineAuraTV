@@ -1,0 +1,13 @@
+# Consumer proguard rules for :core module
+-keep class kotlin.coroutines.jvm.internal.SpillingKt { *; }
+-keep class com.dokar.quickjs.** { *; }
+-keep class com.cineaura.core.sync.supabase.** { *; }
+-keepclassmembers class com.cineaura.core.sync.supabase.** { *; }
+-keep class com.cineaura.core.sync.trakt.** { *; }
+-keepclassmembers class com.cineaura.core.sync.trakt.** { *; }
+-keep class com.cineaura.core.sync.simkl.** { *; }
+-keepclassmembers class com.cineaura.core.sync.simkl.** { *; }
+-keep class com.cineaura.core.debrid.** { *; }
+-keepclassmembers class com.cineaura.core.debrid.** { *; }
+-keep class com.cineaura.core.p2p.** { *; }
+-keepclassmembers class com.cineaura.core.p2p.** { *; }
